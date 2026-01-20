@@ -1,0 +1,88 @@
+{
+    "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+    "name": "security-antipatterns-java",
+    "version": "1.0.0",
+    "description": "Code generation guard for Java web applications - prevents OWASP Top 10 vulnerabilities in Spring Boot, Jakarta EE, Hibernate. Covers injection, deserialization, XSS, authentication, and framework-specific security patterns.",
+    "author": "Subhash Dasyam",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/subhashdasyam/security-antipatterns-java"
+    },
+    "keywords": [
+        "security",
+        "java",
+        "spring-boot",
+        "jakarta-ee",
+        "hibernate",
+        "owasp",
+        "injection",
+        "deserialization",
+        "authentication",
+        "code-review"
+    ],
+    "skills": [
+        {
+            "name": "security-antipatterns-java",
+            "source": "./SKILL.md",
+            "description": "Security anti-patterns guard for Java/Spring Boot/Jakarta EE applications"
+        }
+    ],
+    "resources": [
+        {
+            "name": "injection",
+            "source": "./references/injection.md",
+            "description": "SQL, Command, LDAP, XPath, JPQL injection patterns (CWE-89, CWE-78)"
+        },
+        {
+            "name": "deserialization",
+            "source": "./references/deserialization.md",
+            "description": "ObjectInputStream, XXE, JSON/YAML deserialization vulnerabilities (CWE-502)"
+        },
+        {
+            "name": "xss-output",
+            "source": "./references/xss-output.md",
+            "description": "XSS and template escaping patterns for JSP/Thymeleaf (CWE-79)"
+        },
+        {
+            "name": "auth-access",
+            "source": "./references/auth-access.md",
+            "description": "BOLA, BFLA, sessions, JWT authentication patterns"
+        },
+        {
+            "name": "crypto-secrets",
+            "source": "./references/crypto-secrets.md",
+            "description": "Secrets, hashing, encryption, SecureRandom"
+        },
+        {
+            "name": "input-validation",
+            "source": "./references/input-validation.md",
+            "description": "Bean Validation, forms, file uploads"
+        },
+        {
+            "name": "file-operations",
+            "source": "./references/file-operations.md",
+            "description": "Path traversal, temporary file handling with NIO (CWE-22)"
+        },
+        {
+            "name": "spring-security",
+            "source": "./references/spring-security.md",
+            "description": "Spring Security CSRF, CORS, method security, actuators"
+        },
+        {
+            "name": "jakarta-ee",
+            "source": "./references/jakarta-ee.md",
+            "description": "Servlet security, EJB, JAX-RS patterns"
+        },
+        {
+            "name": "dependencies",
+            "source": "./references/dependencies.md",
+            "description": "Maven/Gradle dependency audit, supply chain vulnerabilities"
+        },
+        {
+            "name": "java-runtime",
+            "source": "./references/java-runtime.md",
+            "description": "Reflection, ReDoS, ScriptEngine vulnerabilities"
+        }
+    ]
+}
